@@ -10,7 +10,7 @@
 ---
 
 <br>
-2. [netlify](https://www.netlify.com/) 에 **Github 계정**으로 회원가입 또는 로그인한다. 다른 배포 방식을 사용해도 상관 없다.
+2. netlify(https://www.netlify.com/) 에 **Github 계정**으로 회원가입 또는 로그인한다. 다른 배포 방식을 사용해도 상관 없다.
 <br>
 
 ---
