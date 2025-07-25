@@ -52,3 +52,4 @@
 
 <br>
 6. 잘 뜨는것을 확인했으면 Github으로 돌아와 .env을 연다.
+<img width="1888" alt="image" src="https://github.com/user-attachments/assets/ed634304-746e-483e-a812-c2199f46f273" />
