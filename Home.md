@@ -53,8 +53,7 @@
 <br>
 6. 잘 뜨는것을 확인했으면 Github으로 돌아와 .env을 연후 알맞게 수정한다.
 
-> [!NOTE]
-> 각 항목의 위치 및 발급 방법은 여기에서 확인할 수 있다.
+## 각 항목의 위치 및 발급 방법은 여기에서 확인할 수 있다.
 
 <div>
 <img width="45%" alt="image" src="https://github.com/user-attachments/assets/7ed3c1bb-684a-496e-8765-6456224b043e" />
